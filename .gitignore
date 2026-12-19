@@ -1,0 +1,43 @@
+# Android / Gradle build artifacts
+build/
+**/build/
+.gradle/
+.kotlin/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Python virtual environments & bytecode
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# SQLite database files (local test/runtime data)
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Environment variables & secrets
+.env
+.env.*
+*.jks
+*.keystore
+secrets.properties
+
+# OS & editor files
+.DS_Store
+Thumbs.db
